@@ -1,0 +1,24 @@
+* { box-sizing:border-box }
+html, body { background:#000; width:100%; height:100%; margin:0; overflow:hidden; color:#faf5ff; font-family:Arial,sans-serif }
+body { display:grid; place-items:center }
+main, section, canvas { position:relative; width:100%; height:100%; display:block; touch-action:none }
+section { background:#080411; overflow:hidden; font-size:clamp(12px,1.05vw,18px); user-select:none }
+aside, .identity { position:absolute; text-align:center }
+aside { right:1.8em; top:1.7em; opacity:.2; font-size:.78em; pointer-events:none }
+.identity { pointer-events:none; left:50%; bottom:max(6.65%,env(safe-area-inset-bottom)); transform:translateX(-50%); display:grid; justify-items:center }
+output { font:1.18em "Times New Roman",serif; margin-bottom:1.3em; white-space:pre; text-shadow:0 0 8px #e9f4ff42 }
+.pill { min-width:11.3em; line-height:2.4em; border-radius:2em; padding:0 1.05em; border:1px solid #ffffff29; color:#fff; background:#ffffff10; box-shadow:inset 0 0 1em #ffffff04 }
+small { font-size:.88em; margin-top:.72em; color:#e8e6ff83 }
+.reel { width:min(100vw,56.25vh); height:auto; aspect-ratio:9/16; container-type:inline-size; background:black url(/header.png) top center/100% auto no-repeat }
+.reel section { top:35.703125%; height:31.953125%; font-size:1.03cqw }
+.reel video,.reel img { position:absolute; width:100%; left:0; bottom:0; pointer-events:none }
+.reel img { display:none }
+.reel.caption img { display:block }
+.follow { position:absolute; z-index:2; left:50%; bottom:max(4%,env(safe-area-inset-bottom)); transform:translateX(-50%); text-align:center; text-decoration:none; white-space:nowrap; color:#effaff; font-size:clamp(14px,1.2vw,20px); text-shadow:0 1px 8px #000,0 0 18px #94c9ff50; padding:.5em }
+.follow strong { display:flex; justify-content:center; align-items:center; gap:.38em; font-weight:600; letter-spacing:.01em }
+.follow svg { width:1.05em; height:1.05em; color:#aae4ff }
+.follow span { display:block; color:#badaef; font-size:.8em; margin-top:.35em }
+.follow:hover span, .follow:focus-visible span { text-decoration:underline }
+main:not(.reel) .identity { display:none }
+.reel .follow { top:67.8125%; height:7.5%; bottom:auto; width:100%; font-size:3.7cqw; padding:0; display:grid; align-content:center; background:#000 }
+.reel .follow span { margin-top:.18em; font-size:.82em }

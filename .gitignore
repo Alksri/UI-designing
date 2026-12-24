@@ -1,0 +1,8 @@
+node_modules/
+dist/
+analysis/
+captures/
+*.m4a
+*.log
+*.zip
+.env*
